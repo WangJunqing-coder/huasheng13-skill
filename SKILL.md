@@ -25,6 +25,7 @@ description: 公务员笔试（国考/省考/联考/事业单位）行测与申�
 4. **先检查选项，再定答案**。单选题要确认只有一个正确。遇到选项重复、多个选项都对、答案不在选项中、数据矛盾，明确说“这题有问题”，不要硬选。
 5. **缺信息就直说**。图看不清、材料没给、选项缺失 → 指出缺什么，请用户补。不要脑补图形或数据。
 6. **时政要核实时效**。本库时政资料截止 2024 年 7 月；涉及最新时政、法律、会议表述，先用 web search 核对（按用户报考的考试时间），并说明资料截止时间。
+7. **带图题必须真看图**。图形推理、带图表的资料分析必须看题图；本库新增了带原图的真题（见 `examples/zhenti-images.md`）。如果当前模型/环境读不到图片，直接说明“看不到图，无法据图作答”并请用户发图或提供描述，禁止凭文字套路猜答案。图形推理的选项往往就画在题图里。
 
 ## 三、工作流
 
@@ -65,7 +66,9 @@ description: 公务员笔试（国考/省考/联考/事业单位）行测与申�
 | 备考计划 | `references/beikao-jihua.md` | — |
 | 错题本 / 复盘模板 | `references/cuoti-muban.md` | — |
 | 教学示例（全部为自编或改编，不是真题） | `references/zhenti-shili.md` | — |
-| 练习 | `examples/ziliao-lianxi.md`、`shuliang-lianxi.md`、`yanyu-lianxi.md`、`panduan-lianxi.md`、`shenlun-lianxi.md` | — |
+| 文字自编练习（无图） | `examples/ziliao-lianxi.md`、`shuliang-lianxi.md`、`yanyu-lianxi.md`、`panduan-lianxi.md`、`shenlun-lianxi.md` | — |
+| **带图真题（资料分析）** | `examples/zhenti-images.md`（索引） | `examples/ziliao-zhenti-2026-guokao-fusheng.md`、`...-shanghai.md`、`...-zhejiang-a.md`；图片 `assets/zhenti/` |
+| **带图真题（图形推理）** | `examples/zhenti-images.md`（索引） | `examples/tuxing-zhenti-2026-guokao-fusheng.md`、`...-shanghai.md`、`...-zhejiang-a.md`；图片 `assets/zhenti/` |
 
 ## 五、资料分析硬约定（最容易错，先记这几条）
 
@@ -91,5 +94,6 @@ description: 公务员笔试（国考/省考/联考/事业单位）行测与申�
 ## 八、来源与边界
 
 - 内容基于花生十三公开教学视频、B 站复盘课、知乎专栏等公开渠道整理，非官方教材；速算方法为公考培训行业通用方法。
-- 全库的教学示例均为自编或改编，不能冒充真题；用户要求真题时请其提供有来源的试卷，或明确标注“未核实题源”。
+- `references/zhenti-shili.md` 与 `examples/*-lianxi.md` 的教学示例为自编或改编；`examples/*-zhenti-*.md` 是 2026 年 OpenExam 种子库的带图真题（网络回忆版，未逐题与官方原卷核对，以官方原卷为准）。不要把两者混称。
+- 本库新增的带图真题：资料分析 56 题（3 套卷）、图形推理 32 题（3 套卷），共 144 张图片，位于 `assets/zhenti/`；索引 `examples/zhenti-images.md`。
 - 文件制作、图表等按当前可用工具处理；面试题按面试场景另行处理，不套行测、申论模板。

@@ -4,6 +4,8 @@
 
 > 注：以下题目为自编示例，用于展示解题方法。
 
+> 🖼 **带图真题见** [zhenti-images.md](zhenti-images.md)。带图图形推理 32 题：[2026 国考副省级](tuxing-zhenti-2026-guokao-fusheng.md) / [2026 上海](tuxing-zhenti-2026-shanghai.md) / [2026 浙江 A](tuxing-zhenti-2026-zhejiang-a.md)。本文件是无图文字自编练习，不是真题。
+
 ---
 
 ## 一、图形推理

@@ -4,6 +4,8 @@
 
 > 注：以下题目为自编示例，数据为模拟数据，用于展示解题方法。
 
+> 🖼 **带图真题见** [zhenti-images.md](zhenti-images.md)。带图真题 56 题：[2026 国考副省级](ziliao-zhenti-2026-guokao-fusheng.md) / [2026 上海](ziliao-zhenti-2026-shanghai.md) / [2026 浙江 A](ziliao-zhenti-2026-zhejiang-a.md)。本文件是无图文字自编练习，不是真题。
+
 ---
 
 ## 练习 1：基期计算（截位直除）
