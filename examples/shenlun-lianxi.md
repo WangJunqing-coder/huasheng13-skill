@@ -1,6 +1,6 @@
 # 申论实战练习题集
 
-本文件收录申论各题型实战练习题，配参考答案，用于巩固 `shenlun.md` 和 `shenlun-biaoda.md` 的方法。
+本文件收录申论各题型实战练习题，配参考答案，用于巩固 `../references/shenlun.md` 和 `../references/shenlun-biaoda.md` 的方法。
 
 > 注：以下题目为自编示例，材料为模拟材料，用于展示解题方法。
 
