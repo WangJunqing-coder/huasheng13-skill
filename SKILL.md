@@ -67,8 +67,8 @@ description: 公务员笔试（国考/省考/联考/事业单位）行测与申�
 | 错题本 / 复盘模板 | `references/cuoti-muban.md` | — |
 | 教学示例（全部为自编或改编，不是真题） | `references/zhenti-shili.md` | — |
 | 文字自编练习（无图） | `examples/ziliao-lianxi.md`、`shuliang-lianxi.md`、`yanyu-lianxi.md`、`panduan-lianxi.md`、`shenlun-lianxi.md` | — |
-| **带图真题（资料分析）** | `examples/zhenti-images.md`（索引） | `examples/ziliao-zhenti-2026-guokao-fusheng.md`、`...-shanghai.md`、`...-zhejiang-a.md`；图片 `assets/zhenti/` |
-| **带图真题（图形推理）** | `examples/zhenti-images.md`（索引） | `examples/tuxing-zhenti-2026-guokao-fusheng.md`、`...-shanghai.md`、`...-zhejiang-a.md`；图片 `assets/zhenti/` |
+| **带图真题（机读，优先）** | `bank/zhenti-2026.jsonl`（一行一题，自包含 material） | `bank/zhenti-2026.json`（按卷嵌套）、`bank/README.md`（字段说明）。按 `paperSlug`、`no`、`module` 筛；图片看 `stemImages` / `options[].images` / `material.images` / `analysisImages` |
+| **带图真题（人读）** | `examples/zhenti-images.md`（索引） | `examples/ziliao-zhenti-2026-*.md`、`examples/tuxing-zhenti-2026-*.md`；图片 `assets/zhenti/` |
 
 ## 五、资料分析硬约定（最容易错，先记这几条）
 

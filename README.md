@@ -216,6 +216,7 @@ D
 | 2026 浙江《行测》A 类 | 15 题 · 3 组材料 | 10 题 |
 
 - 共 **88 道带图真题**、144 张图片（约 1.1 MB），在 `assets/zhenti/`；索引见 [examples/zhenti-images.md](examples/zhenti-images.md)。
+- **机读版**：`bank/zhenti-2026.json`（按卷 → `materials[]` + `questions[]`）与 `bank/zhenti-2026.jsonl`（一行一题、自包含材料）。字段说明与用法见 [bank/README.md](bank/README.md)。AI 取题优先读 JSONL/JSON，Markdown 供人读。
 - 资料分析按材料分组、附答案与解析；图形推理的题图+选项在同一图，解析图保留。
 - 题目/答案/解析照录 OpenExam 种子库，原卷为网络回忆版，**未逐题与官方原卷核对**；有争议以官方原卷为准。
 - 原 `examples/*-lianxi.md` 5 份仍是无图的文字自编练习。
@@ -259,6 +260,10 @@ huasheng13-skill/
 │   ├── beikao-jihua.md        #   备考计划与方法论
 │   ├── cuoti-muban.md         #   错题本模板与复盘方法
 │   └── zhenti-shili.md        #   各模块教学示例与解析
+├── bank/                       # 机读题库（JSON / JSONL）
+│   ├── zhenti-2026.json        #   按卷嵌套：materials[] + questions[]
+│   ├── zhenti-2026.jsonl       #   一行一题，自包含 material（88 行）
+│   └── README.md               #   字段说明与用法
 ├── assets/zhenti/              # 144 张带图真题的图片（来自 OpenExam）
 └── examples/
     ├── ziliao-lianxi.md       #   资料分析实战练习（文字自编）

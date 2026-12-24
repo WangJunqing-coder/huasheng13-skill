@@ -2,6 +2,8 @@
 
 题库来自本地 **OpenExam** 项目的种子库 `data/openexam.seed.db.gz`（`paper_saduck_*` 记录），原卷为 2026 年网络回忆版。共 **3 套卷 × 2 个模块 = 56 道资料分析 + 32 道图形推理**，题图/材料图/解析图 144 个文件（约 1.1 MB），全部复制在 `assets/zhenti/`，正文用相对路径引用。
 
+> **机读版（推荐 AI 检索）**：`bank/zhenti-2026.json`（按试卷嵌套）与 `bank/zhenti-2026.jsonl`（一行一题、自包含材料）。88 题的字段说明与用法见 [bank/README.md](../bank/README.md)。下面这些 Markdown 是供人阅读的展示版，同一题源、同样未逐题官方核对。
+
 | 试卷 | 资料分析 | 图形推理 |
 | --- | --- | --- |
 | 2026 年国家公务员录用考试《行测》（副省级） | [ziliao-zhenti-2026-guokao-fusheng.md](ziliao-zhenti-2026-guokao-fusheng.md) · 20 题 | [tuxing-zhenti-2026-guokao-fusheng.md](tuxing-zhenti-2026-guokao-fusheng.md) · 10 题 |
